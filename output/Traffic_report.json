@@ -1,0 +1,1309 @@
+{
+    "image": "input\\Traffic.png",
+    "image_width": 1222,
+    "image_height": 607,
+    "overall_status": "VIOLATION",
+    "custom_model_available": false,
+    "general_detections": [
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.9509,
+            "bbox": [
+                0.14,
+                420.71,
+                195.71,
+                581.88
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.933,
+            "bbox": [
+                368.95,
+                286.82,
+                527.11,
+                418.91
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.9192,
+            "bbox": [
+                216.39,
+                402.71,
+                391.52,
+                534.85
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.9117,
+            "bbox": [
+                505.94,
+                279.31,
+                680.69,
+                421.37
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.9008,
+            "bbox": [
+                195.27,
+                287.55,
+                356.07,
+                413.91
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.8892,
+            "bbox": [
+                320.71,
+                183.15,
+                460.32,
+                299.97
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.8792,
+            "bbox": [
+                674.65,
+                198.34,
+                767.74,
+                313.28
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.8685,
+            "bbox": [
+                821.65,
+                420.86,
+                855.43,
+                526.53
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "truck",
+            "class_normalized": "truck",
+            "confidence": 0.8663,
+            "bbox": [
+                460.78,
+                58.68,
+                725.96,
+                298.44
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.8635,
+            "bbox": [
+                853.05,
+                33.75,
+                956.68,
+                115.56
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.863,
+            "bbox": [
+                211.64,
+                504.97,
+                411.99,
+                604.75
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.8622,
+            "bbox": [
+                874.31,
+                78.54,
+                997.83,
+                164.16
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "truck",
+            "class_normalized": "truck",
+            "confidence": 0.833,
+            "bbox": [
+                762.98,
+                236.53,
+                905.35,
+                381.96
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.8243,
+            "bbox": [
+                699.19,
+                100.15,
+                767.96,
+                202.34
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.7898,
+            "bbox": [
+                844.02,
+                349.86,
+                893.14,
+                428.26
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.7813,
+            "bbox": [
+                16.73,
+                539.07,
+                202.03,
+                606.16
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.7569,
+            "bbox": [
+                1142.1,
+                146.32,
+                1167.69,
+                199.39
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.7497,
+            "bbox": [
+                818.5,
+                0.44,
+                914.85,
+                62.27
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.7474,
+            "bbox": [
+                990.25,
+                397.74,
+                1033.86,
+                451.11
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.7376,
+            "bbox": [
+                976.75,
+                28.29,
+                1073.42,
+                109.14
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.7359,
+            "bbox": [
+                454.17,
+                287.33,
+                527.0,
+                419.49
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.7126,
+            "bbox": [
+                1123.75,
+                61.86,
+                1144.39,
+                123.42
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.7058,
+            "bbox": [
+                699.23,
+                87.49,
+                843.39,
+                202.71
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.7044,
+            "bbox": [
+                992.22,
+                434.19,
+                1033.13,
+                495.88
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.6982,
+            "bbox": [
+                331.56,
+                474.24,
+                377.66,
+                515.07
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.6958,
+            "bbox": [
+                51.32,
+                342.51,
+                160.96,
+                443.8
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.6846,
+            "bbox": [
+                926.64,
+                0.25,
+                1034.12,
+                58.63
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.6239,
+            "bbox": [
+                1022.63,
+                116.86,
+                1058.29,
+                173.65
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "truck",
+            "class_normalized": "truck",
+            "confidence": 0.6214,
+            "bbox": [
+                609.71,
+                9.26,
+                702.49,
+                109.37
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.6147,
+            "bbox": [
+                1151.91,
+                34.41,
+                1173.33,
+                62.96
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.5964,
+            "bbox": [
+                1009.61,
+                275.94,
+                1052.58,
+                341.27
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.5661,
+            "bbox": [
+                941.29,
+                451.16,
+                967.75,
+                510.32
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "truck",
+            "class_normalized": "truck",
+            "confidence": 0.5599,
+            "bbox": [
+                43.39,
+                2.27,
+                199.76,
+                300.13
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.5455,
+            "bbox": [
+                1113.26,
+                209.4,
+                1162.54,
+                272.55
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.5374,
+            "bbox": [
+                1055.37,
+                87.32,
+                1081.77,
+                123.26
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.5287,
+            "bbox": [
+                1195.05,
+                70.16,
+                1216.01,
+                145.46
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.5123,
+            "bbox": [
+                773.31,
+                235.5,
+                813.15,
+                283.24
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.5111,
+            "bbox": [
+                702.32,
+                289.67,
+                742.01,
+                348.38
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.5103,
+            "bbox": [
+                1023.15,
+                311.37,
+                1077.87,
+                370.55
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.5094,
+            "bbox": [
+                844.54,
+                383.75,
+                898.96,
+                438.71
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "truck",
+            "class_normalized": "truck",
+            "confidence": 0.5009,
+            "bbox": [
+                939.67,
+                203.91,
+                1013.19,
+                313.29
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.4812,
+            "bbox": [
+                804.27,
+                68.32,
+                824.39,
+                91.89
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.4597,
+            "bbox": [
+                656.4,
+                44.47,
+                796.08,
+                126.11
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.458,
+            "bbox": [
+                391.15,
+                124.85,
+                479.25,
+                207.76
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.454,
+            "bbox": [
+                754.1,
+                343.08,
+                782.13,
+                430.37
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.4304,
+            "bbox": [
+                689.49,
+                318.35,
+                732.86,
+                377.11
+            ],
+            "source_model": "general",
+            "tile_number": 1
+        },
+        {
+            "class": "car",
+            "class_normalized": "car",
+            "confidence": 0.424,
+            "bbox": [
+                781.56,
+                147.85,
+                901.32,
+                240.47
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.4238,
+            "bbox": [
+                638.7,
+                456.53,
+                670.5,
+                507.2
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "truck",
+            "class_normalized": "truck",
+            "confidence": 0.4199,
+            "bbox": [
+                781.93,
+                147.95,
+                901.28,
+                240.19
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.4147,
+            "bbox": [
+                1021.03,
+                147.13,
+                1051.72,
+                199.16
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.4056,
+            "bbox": [
+                941.98,
+                140.93,
+                968.79,
+                165.49
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.378,
+            "bbox": [
+                1044.47,
+                220.64,
+                1074.81,
+                294.96
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "person",
+            "class_normalized": "person",
+            "confidence": 0.366,
+            "bbox": [
+                882.13,
+                341.19,
+                905.37,
+                397.87
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.3199,
+            "bbox": [
+                942.97,
+                491.13,
+                989.84,
+                556.23
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.3089,
+            "bbox": [
+                1005.86,
+                473.12,
+                1065.78,
+                544.64
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        },
+        {
+            "class": "motorcycle",
+            "class_normalized": "motorcycle",
+            "confidence": 0.2972,
+            "bbox": [
+                687.02,
+                357.8,
+                731.94,
+                426.86
+            ],
+            "source_model": "general",
+            "tile_number": 2
+        }
+    ],
+    "specialized_detections": [],
+    "violations": [
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "NO_VIOLATION",
+            "confidence": 0.7126,
+            "motorcycle_number": 1,
+            "associated_rider_count": 2,
+            "bbox": [
+                1113.26,
+                209.4,
+                1162.54,
+                272.55
+            ]
+        },
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "NO_VIOLATION",
+            "confidence": 0.378,
+            "motorcycle_number": 2,
+            "associated_rider_count": 2,
+            "bbox": [
+                1023.15,
+                311.37,
+                1077.87,
+                370.55
+            ]
+        },
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "VIOLATION",
+            "confidence": 0.366,
+            "motorcycle_number": 3,
+            "associated_rider_count": 3,
+            "bbox": [
+                844.54,
+                383.75,
+                898.96,
+                438.71
+            ],
+            "note": "Heuristic person-to-motorcycle association; review visually."
+        },
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "NO_VIOLATION",
+            "confidence": 0.6239,
+            "motorcycle_number": 4,
+            "associated_rider_count": 1,
+            "bbox": [
+                1021.03,
+                147.13,
+                1051.72,
+                199.16
+            ]
+        },
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "NO_VIOLATION",
+            "confidence": 0.5661,
+            "motorcycle_number": 5,
+            "associated_rider_count": 1,
+            "bbox": [
+                942.97,
+                491.13,
+                989.84,
+                556.23
+            ]
+        },
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "NO_VIOLATION",
+            "confidence": 0.7044,
+            "motorcycle_number": 6,
+            "associated_rider_count": 2,
+            "bbox": [
+                1005.86,
+                473.12,
+                1065.78,
+                544.64
+            ]
+        },
+        {
+            "type": "TRIPLE_RIDING",
+            "status": "NO_VIOLATION",
+            "confidence": 0.4304,
+            "motorcycle_number": 7,
+            "associated_rider_count": 2,
+            "bbox": [
+                687.02,
+                357.8,
+                731.94,
+                426.86
+            ]
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.7569,
+            "person_number": 1,
+            "bbox": [
+                1142.1,
+                146.32,
+                1167.69,
+                199.39
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.7126,
+            "person_number": 2,
+            "bbox": [
+                1123.75,
+                61.86,
+                1144.39,
+                123.42
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.5964,
+            "person_number": 3,
+            "bbox": [
+                1009.61,
+                275.94,
+                1052.58,
+                341.27
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.378,
+            "person_number": 4,
+            "bbox": [
+                1044.47,
+                220.64,
+                1074.81,
+                294.96
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.8685,
+            "person_number": 5,
+            "bbox": [
+                821.65,
+                420.86,
+                855.43,
+                526.53
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.7898,
+            "person_number": 6,
+            "bbox": [
+                844.02,
+                349.86,
+                893.14,
+                428.26
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.366,
+            "person_number": 7,
+            "bbox": [
+                882.13,
+                341.19,
+                905.37,
+                397.87
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.6239,
+            "person_number": 8,
+            "bbox": [
+                1022.63,
+                116.86,
+                1058.29,
+                173.65
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.5661,
+            "person_number": 9,
+            "bbox": [
+                941.29,
+                451.16,
+                967.75,
+                510.32
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.7474,
+            "person_number": 10,
+            "bbox": [
+                990.25,
+                397.74,
+                1033.86,
+                451.11
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.7044,
+            "person_number": 11,
+            "bbox": [
+                992.22,
+                434.19,
+                1033.13,
+                495.88
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.5111,
+            "person_number": 12,
+            "bbox": [
+                702.32,
+                289.67,
+                742.01,
+                348.38
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "HELMET",
+            "status": "UNCERTAIN",
+            "confidence": 0.4304,
+            "person_number": 13,
+            "bbox": [
+                689.49,
+                318.35,
+                732.86,
+                377.11
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.9509,
+            "car_number": 1,
+            "bbox": [
+                0.14,
+                420.71,
+                195.71,
+                581.88
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.933,
+            "car_number": 2,
+            "bbox": [
+                368.95,
+                286.82,
+                527.11,
+                418.91
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.9192,
+            "car_number": 3,
+            "bbox": [
+                216.39,
+                402.71,
+                391.52,
+                534.85
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.9117,
+            "car_number": 4,
+            "bbox": [
+                505.94,
+                279.31,
+                680.69,
+                421.37
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.9008,
+            "car_number": 5,
+            "bbox": [
+                195.27,
+                287.55,
+                356.07,
+                413.91
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.8892,
+            "car_number": 6,
+            "bbox": [
+                320.71,
+                183.15,
+                460.32,
+                299.97
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.8792,
+            "car_number": 7,
+            "bbox": [
+                674.65,
+                198.34,
+                767.74,
+                313.28
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.8635,
+            "car_number": 8,
+            "bbox": [
+                853.05,
+                33.75,
+                956.68,
+                115.56
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.863,
+            "car_number": 9,
+            "bbox": [
+                211.64,
+                504.97,
+                411.99,
+                604.75
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.8622,
+            "car_number": 10,
+            "bbox": [
+                874.31,
+                78.54,
+                997.83,
+                164.16
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.8243,
+            "car_number": 11,
+            "bbox": [
+                699.19,
+                100.15,
+                767.96,
+                202.34
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.7813,
+            "car_number": 12,
+            "bbox": [
+                16.73,
+                539.07,
+                202.03,
+                606.16
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.7497,
+            "car_number": 13,
+            "bbox": [
+                818.5,
+                0.44,
+                914.85,
+                62.27
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.7376,
+            "car_number": 14,
+            "bbox": [
+                976.75,
+                28.29,
+                1073.42,
+                109.14
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.7359,
+            "car_number": 15,
+            "bbox": [
+                454.17,
+                287.33,
+                527.0,
+                419.49
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.7058,
+            "car_number": 16,
+            "bbox": [
+                699.23,
+                87.49,
+                843.39,
+                202.71
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.6958,
+            "car_number": 17,
+            "bbox": [
+                51.32,
+                342.51,
+                160.96,
+                443.8
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.6846,
+            "car_number": 18,
+            "bbox": [
+                926.64,
+                0.25,
+                1034.12,
+                58.63
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.4597,
+            "car_number": 19,
+            "bbox": [
+                656.4,
+                44.47,
+                796.08,
+                126.11
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.458,
+            "car_number": 20,
+            "bbox": [
+                391.15,
+                124.85,
+                479.25,
+                207.76
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        },
+        {
+            "type": "SEATBELT",
+            "status": "UNCERTAIN",
+            "confidence": 0.424,
+            "car_number": 21,
+            "bbox": [
+                781.56,
+                147.85,
+                901.32,
+                240.47
+            ],
+            "evidence": null,
+            "note": "Custom violation model is not available."
+        }
+    ],
+    "annotated_image": "D:\\Abhinav\\AI\\AIML\\Traffic Violation System\\output\\Traffic_annotated.jpg"
+}
