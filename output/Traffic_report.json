@@ -3,7 +3,7 @@
     "image_width": 1222,
     "image_height": 607,
     "overall_status": "VIOLATION",
-    "custom_model_available": false,
+    "custom_model_available": true,
     "general_detections": [
         {
             "class": "car",
@@ -734,7 +734,32 @@
             "tile_number": 2
         }
     ],
-    "specialized_detections": [],
+    "specialized_detections": [
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.5257,
+            "bbox": [
+                1071.25,
+                34.5,
+                1101.01,
+                70.43
+            ],
+            "source_model": "custom"
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.4517,
+            "bbox": [
+                28.44,
+                335.01,
+                184.45,
+                455.17
+            ],
+            "source_model": "custom"
+        }
+    ],
     "violations": [
         {
             "type": "TRIPLE_RIDING",
@@ -840,7 +865,7 @@
                 199.39
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -854,7 +879,7 @@
                 123.42
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -868,7 +893,7 @@
                 341.27
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -882,7 +907,7 @@
                 294.96
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -896,7 +921,7 @@
                 526.53
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -910,7 +935,7 @@
                 428.26
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -924,7 +949,7 @@
                 397.87
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -938,7 +963,7 @@
                 173.65
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -952,7 +977,7 @@
                 510.32
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -966,7 +991,7 @@
                 451.11
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -980,7 +1005,7 @@
                 495.88
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -994,7 +1019,7 @@
                 348.38
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "HELMET",
@@ -1008,7 +1033,7 @@
                 377.11
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "No clear helmet/no-helmet evidence in the head region."
         },
         {
             "type": "SEATBELT",
@@ -1022,7 +1047,7 @@
                 581.88
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1036,7 +1061,7 @@
                 418.91
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1050,7 +1075,7 @@
                 534.85
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1064,7 +1089,7 @@
                 421.37
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1078,7 +1103,7 @@
                 413.91
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1092,7 +1117,7 @@
                 299.97
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1106,7 +1131,7 @@
                 313.28
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1120,7 +1145,7 @@
                 115.56
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1134,7 +1159,7 @@
                 604.75
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1148,7 +1173,7 @@
                 164.16
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1162,7 +1187,7 @@
                 202.34
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1176,7 +1201,7 @@
                 606.16
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1190,7 +1215,7 @@
                 62.27
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1204,7 +1229,7 @@
                 109.14
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1218,7 +1243,7 @@
                 419.49
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1232,7 +1257,7 @@
                 202.71
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1246,7 +1271,7 @@
                 443.8
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1260,7 +1285,7 @@
                 58.63
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1274,7 +1299,7 @@
                 126.11
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1288,7 +1313,7 @@
                 207.76
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         },
         {
             "type": "SEATBELT",
@@ -1302,7 +1327,7 @@
                 240.47
             ],
             "evidence": null,
-            "note": "Custom violation model is not available."
+            "note": "Seatbelt is not clearly visible or detected."
         }
     ],
     "annotated_image": "D:\\Abhinav\\AI\\AIML\\Traffic Violation System\\output\\Traffic_annotated.jpg"

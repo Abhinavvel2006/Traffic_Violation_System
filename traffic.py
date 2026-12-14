@@ -6,6 +6,25 @@ Model 1: pretrained Ultralytics YOLO model for people and vehicles.
 Model 2: custom-trained YOLO model for helmet/no-helmet and
          seatbelt/no-seatbelt classes.
 
+1. Phase 1.1 General object detection
+   
+   Improve car, motorcycle, truck, bus and person detection.
+2. Phase 1.2  Helmet detection
+   
+   Build and train the specialized helmet model.
+3. Phase 1.3  Seatbelt detection
+   
+   Build and train the specialized seatbelt model.
+4. Phase 1.4  Triple-riding detection
+   
+   Improve rider association and counting.
+5. Phase 1.5  Output and testing
+   
+   Improve annotations, violation classification and JSON reports.
+6. Phase 1.6  Final validation
+   
+   Test road overview images and close-up images.
+
 IMPORTANT:
 - The custom model must be trained with correctly labelled traffic images.
 - A missing custom model results in UNCERTAIN violation checks, not guesses.
@@ -29,7 +48,7 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_INPUT = ROOT / "input"
 DEFAULT_OUTPUT = ROOT / "output"
 DEFAULT_GENERAL_MODEL = "yolo11n.pt"
-DEFAULT_CUSTOM_MODEL = ROOT / "models" / "best.pt"
+DEFAULT_CUSTOM_MODEL = ROOT / "models" / "helmet_best.pt"
 
 # COCO class names used by the general pretrained model.
 TARGET_GENERAL_CLASSES = {
@@ -62,7 +81,11 @@ def normalize_name(name: str) -> str:
     return str(name).strip().lower().replace(" ", "_")
 
 
-def extract_detections(result: Any, model_label: str) -> list[dict[str, Any]]:
+def extract_detections(
+    result: Any,
+    model_label: str,
+    min_confidence: float | None = None
+) -> list[dict[str, Any]]:
     """Convert one Ultralytics result into ordinary Python dictionaries."""
     detections = []
     if result.boxes is None:
@@ -77,17 +100,20 @@ def extract_detections(result: Any, model_label: str) -> list[dict[str, Any]]:
 
         normalized = normalize_name(class_name)
 
-        threshold = CLASS_THRESHOLDS.get(normalized, 0.35)
-
+        threshold = (
+        min_confidence
+        if min_confidence is not None
+        else CLASS_THRESHOLDS.get(normalized, 0.35)
+        )
         if confidence < threshold:
             continue
 
         detections.append({
-        "class": str(class_name),
-        "class_normalized": normalized,
-        "confidence": round(confidence, 4),
-        "bbox": [round(value, 2) for value in coordinates],
-        "source_model": model_label,
+            "class": str(class_name),
+            "class_normalized": normalized,
+            "confidence": round(confidence, 4),
+            "bbox": [round(value, 2) for value in coordinates],
+            "source_model": model_label,
         })
 
     return detections
@@ -460,25 +486,43 @@ def check_traffic_violation(
     general_model = YOLO(str(general_model_path))
 
     general = detect_general_tiled(
-    model=general_model,
-    image_rgb=image_rgb,
-    confidence=0.08,
-    imgsz=1280
+        model=general_model,
+        image_rgb=image_rgb,
+        confidence=0.08,
+        imgsz=1280,
     )
 
     custom_path = Path(custom_model_path)
-    if custom_path.is_file():
-        custom_model = YOLO(str(custom_path))
-        custom_results = custom_model.predict(
-            source=image_rgb,
-            conf=confidence,
-            verbose=False,
-        )
-        specialized = extract_detections(custom_results[0], "custom")
-        custom_model_available = True
+    custom_model_available = custom_path.is_file()
+    specialized = []
+
+    if custom_model_available:
+        try:
+            custom_model = YOLO(str(custom_path))
+            custom_results = custom_model.predict(
+                source=image_rgb,
+                conf=confidence,
+                imgsz=640,
+                iou=0.50,
+                max_det=300,
+                device="cpu",
+                verbose=False,
+            )
+            if custom_results:
+                specialized = extract_detections(
+                    custom_results[0],
+                    "custom",
+                    min_confidence=confidence,
+                )
+        except Exception as exc:
+            custom_model_available = False
+            print(
+                f"WARNING: Custom model could not be loaded or used: {custom_path}\n"
+                f"Reason: {exc}\n"
+                "Helmet and seatbelt checks will be UNCERTAIN until the custom "
+                "model is available."
+            )
     else:
-        specialized = []
-        custom_model_available = False
         print(
             f"WARNING: Custom model not found: {custom_path}\n"
             "Helmet and seatbelt checks will be UNCERTAIN until the custom "
