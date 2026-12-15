@@ -738,26 +738,28 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.5257,
+            "confidence": 0.4953,
             "bbox": [
-                1071.25,
-                34.5,
-                1101.01,
-                70.43
+                27.05,
+                327.61,
+                187.32,
+                457.23
             ],
-            "source_model": "custom"
+            "source_model": "custom",
+            "tile_number": 1
         },
         {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4517,
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.4108,
             "bbox": [
-                28.44,
-                335.01,
-                184.45,
-                455.17
+                454.19,
+                289.79,
+                540.26,
+                393.34
             ],
-            "source_model": "custom"
+            "source_model": "custom",
+            "tile_number": 2
         }
     ],
     "violations": [

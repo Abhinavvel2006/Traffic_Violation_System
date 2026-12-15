@@ -1,7 +1,4 @@
 """
-traffic.py
-Hybrid AI-based traffic violation detection.
-
 Model 1: pretrained Ultralytics YOLO model for people and vehicles.
 Model 2: custom-trained YOLO model for helmet/no-helmet and
          seatbelt/no-seatbelt classes.
@@ -24,11 +21,6 @@ Model 2: custom-trained YOLO model for helmet/no-helmet and
 6. Phase 1.6  Final validation
    
    Test road overview images and close-up images.
-
-IMPORTANT:
-- The custom model must be trained with correctly labelled traffic images.
-- A missing custom model results in UNCERTAIN violation checks, not guesses.
-- This is an assistance tool; detections require human review.
 """
 from __future__ import annotations
 
@@ -121,6 +113,65 @@ def extract_detections(
 def center(box: list[float]) -> tuple[float, float]:
     x1, y1, x2, y2 = box
     return ((x1 + x2) / 2.0, (y1 + y2) / 2.0)
+
+def rider_head_region(person: dict[str, Any]) -> list[float]:
+    """Return the region where a rider's helmet is expected."""
+    x1, y1, x2, y2 = person["bbox"]
+    width = max(x2 - x1, 1.0)
+    height = max(y2 - y1, 1.0)
+    return [
+        x1 - 0.10 * width,
+        y1 - 0.05 * height,
+        x2 + 0.10 * width,
+        y1 + 0.38 * height,
+    ]
+
+
+def associate_helmet_detections(
+    riders: list[dict[str, Any]],
+    specialized: list[dict[str, Any]],
+) -> dict[int, list[dict[str, Any]]]:
+    """Associate each helmet-class detection with one rider."""
+    evidence_by_rider = {id(rider): [] for rider in riders}
+    helmet_detections = [
+        detection for detection in specialized
+        if detection["class_normalized"] in HELMET_POSITIVE | HELMET_NEGATIVE
+    ]
+
+    for detection in sorted(
+        helmet_detections,
+        key=lambda item: item["confidence"],
+        reverse=True,
+    ):
+        candidates = []
+        detection_center = center(detection["bbox"])
+
+        for rider in riders:
+            region = rider_head_region(rider)
+            overlap = box_intersection_over_area(detection["bbox"], region)
+            cx, cy = detection_center
+            x1, y1, x2, y2 = region
+            center_in_region = x1 <= cx <= x2 and y1 <= cy <= y2
+
+            if overlap < 0.15 and not center_in_region:
+                continue
+
+            rider_x1, rider_y1, rider_x2, rider_y2 = rider["bbox"]
+            rider_width = max(rider_x2 - rider_x1, 1.0)
+            rider_height = max(rider_y2 - rider_y1, 1.0)
+            normalized_distance = (
+                ((cx - (x1 + x2) / 2) / rider_width) ** 2
+                + ((cy - (y1 + y2) / 2) / rider_height) ** 2
+            )
+            candidates.append(
+                (-overlap, normalized_distance, id(rider), rider)
+            )
+
+        if candidates:
+            _, _, rider_id, _ = min(candidates)
+            evidence_by_rider[rider_id].append(detection)
+
+    return evidence_by_rider
 
 
 def associate_people_with_motorcycles(
@@ -249,6 +300,20 @@ def box_iou(box_a, box_b):
     return intersection / union if union > 0 else 0
 
 
+def box_intersection_over_area(box_a, box_b):
+    """Return the fraction of box_a covered by box_b."""
+    ax1, ay1, ax2, ay2 = box_a
+    bx1, by1, bx2, by2 = box_b
+
+    intersection = (
+        max(0, min(ax2, bx2) - max(ax1, bx1))
+        * max(0, min(ay2, by2) - max(ay1, by1))
+    )
+    area_a = max(0, ax2 - ax1) * max(0, ay2 - ay1)
+
+    return intersection / area_a if area_a > 0 else 0
+
+
 def class_aware_nms(
     detections,
     iou_threshold=CROSS_TILE_NMS_IOU
@@ -295,7 +360,6 @@ def class_aware_nms(
         key=lambda d: d["confidence"],
         reverse=True
     )
-
 
 def classify_violations(
     general: list[dict[str, Any]],
@@ -357,18 +421,11 @@ def classify_violations(
                 seen_people.add(identity)
                 rider_people.append(rider)
 
-    # Helmet evidence is evaluated around the upper part of each rider box.
+    helmet_evidence = associate_helmet_detections(rider_people, specialized)
+
+    # Helmet evidence is evaluated separately for each associated rider.
     for person_number, person in enumerate(rider_people, start=1):
-        x1, y1, x2, y2 = person["bbox"]
-        width = max(x2 - x1, 1.0)
-        height = max(y2 - y1, 1.0)
-        head_region = [
-            x1 - 0.10 * width,
-            y1 - 0.05 * height,
-            x2 + 0.10 * width,
-            y1 + 0.38 * height,
-        ]
-        nearby = detections_in_region(specialized, head_region)
+        nearby = helmet_evidence[id(person)]
         no_helmet = [d for d in nearby if d["class_normalized"] in HELMET_NEGATIVE]
         helmet = [d for d in nearby if d["class_normalized"] in HELMET_POSITIVE]
 
@@ -471,7 +528,7 @@ def draw_annotations(
 
     return cv2.cvtColor(output, cv2.COLOR_BGR2RGB)
 
-
+# detect the traffic violation
 def check_traffic_violation(
     image_path: str | Path,
     general_model_path: str = DEFAULT_GENERAL_MODEL,
@@ -499,21 +556,12 @@ def check_traffic_violation(
     if custom_model_available:
         try:
             custom_model = YOLO(str(custom_path))
-            custom_results = custom_model.predict(
-                source=image_rgb,
-                conf=confidence,
+            specialized = detect_custom_tiled(
+                model=custom_model,
+                image_rgb=image_rgb,
+                confidence=confidence,
                 imgsz=640,
-                iou=0.50,
-                max_det=300,
-                device="cpu",
-                verbose=False,
             )
-            if custom_results:
-                specialized = extract_detections(
-                    custom_results[0],
-                    "custom",
-                    min_confidence=confidence,
-                )
         except Exception as exc:
             custom_model_available = False
             print(
@@ -639,6 +687,47 @@ def detect_general_tiled(
     # Merge duplicates detected across overlapping tiles
     return class_aware_nms(all_detections)
 
+def detect_custom_tiled(
+    model,
+    image_rgb,
+    confidence=0.25,
+    imgsz=640,
+):
+    """Run the custom model on overlapping tiles and merge detections."""
+    all_detections = []
+
+    for tile_number, (tile, offset_x, offset_y) in enumerate(
+        generate_tiles(image_rgb),
+        start=1,
+    ):
+        results = model.predict(
+            source=tile,
+            conf=confidence,
+            imgsz=imgsz,
+            iou=0.50,
+            max_det=300,
+            device="cpu",
+            verbose=False,
+        )
+
+        tile_detections = extract_detections(
+            results[0],
+            "custom",
+            min_confidence=confidence,
+        )
+
+        for detection in tile_detections:
+            x1, y1, x2, y2 = detection["bbox"]
+            detection["bbox"] = [
+                round(x1 + offset_x, 2),
+                round(y1 + offset_y, 2),
+                round(x2 + offset_x, 2),
+                round(y2 + offset_y, 2),
+            ]
+            detection["tile_number"] = tile_number
+            all_detections.append(detection)
+
+    return class_aware_nms(all_detections)
 
 def main():
     parser = argparse.ArgumentParser(

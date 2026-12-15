@@ -57,9 +57,9 @@ def list_images(input_path: str | Path) -> Iterator[Path]:
 
 if __name__ == "__main__":
     # Quick input-module test:
-    default_image = Path(__file__).with_name("input") / "Traffic.png"
+    default_image = Path(__file__).with_name("input") / "helmet.jpg"
     if default_image.exists():
         x = load_image(default_image)
         print(f"Image loaded successfully: shape={x.shape}, dtype={x.dtype}")
     else:
-        print("Place a traffic image at input/Traffic.png to test data.py.")
+        print("Place a traffic image at input/helmet.jpg to test data.py.")
