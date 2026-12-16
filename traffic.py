@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_INPUT = ROOT / "input"
 DEFAULT_OUTPUT = ROOT / "output"
 DEFAULT_GENERAL_MODEL = "yolo11n.pt"
-DEFAULT_CUSTOM_MODEL = ROOT / "models" / "helmet_best.pt"
+DEFAULT_CUSTOM_MODEL = ROOT / "models" / "helmet_best_v2.pt"
 
 # COCO class names used by the general pretrained model.
 TARGET_GENERAL_CLASSES = {
