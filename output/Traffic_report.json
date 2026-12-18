@@ -738,25 +738,12 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.4953,
+            "confidence": 0.5715,
             "bbox": [
-                27.05,
-                327.61,
-                187.32,
-                457.23
-            ],
-            "source_model": "custom",
-            "tile_number": 1
-        },
-        {
-            "class": "no helmet",
-            "class_normalized": "no_helmet",
-            "confidence": 0.4108,
-            "bbox": [
-                454.19,
-                289.79,
-                540.26,
-                393.34
+                459.98,
+                474.9,
+                517.3,
+                526.47
             ],
             "source_model": "custom",
             "tile_number": 2

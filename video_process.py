@@ -1,7 +1,7 @@
 import cv2
 from ultralytics import YOLO
 
-model = YOLO("models/helmet_best.pt")
+model = YOLO("models/best.pt")
 cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
 
 if not cap.isOpened():
@@ -16,7 +16,7 @@ while True:
     results = model.predict(
         source=frame,
         imgsz=640,
-        conf=0.40,
+        conf=0.45,
         device="cpu",
         verbose=False
     )

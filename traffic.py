@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_INPUT = ROOT / "input"
 DEFAULT_OUTPUT = ROOT / "output"
 DEFAULT_GENERAL_MODEL = "yolo11n.pt"
-DEFAULT_CUSTOM_MODEL = ROOT / "models" / "helmet_best_v2.pt"
+DEFAULT_CUSTOM_MODEL = ROOT / "models" / "best.pt"
 
 # COCO class names used by the general pretrained model.
 TARGET_GENERAL_CLASSES = {
@@ -634,7 +634,7 @@ def check_traffic_violation(
 def detect_general_tiled(
     model,
     image_rgb,
-    confidence=0.08,
+    confidence=0.20,
     imgsz=INFERENCE_SIZE
 ):
     """Run YOLO on overlapping tiles and merge detections."""

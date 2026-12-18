@@ -138,66 +138,105 @@
     ],
     "specialized_detections": [
         {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.7378,
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.8224,
             "bbox": [
-                7034.73,
-                3456.0,
-                7616.21,
-                4047.37
+                578.93,
+                4032.0,
+                1137.82,
+                4657.41
             ],
             "source_model": "custom",
-            "tile_number": 97
+            "tile_number": 100
+        },
+        {
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.6978,
+            "bbox": [
+                809.24,
+                4235.85,
+                1344.0,
+                4799.45
+            ],
+            "source_model": "custom",
+            "tile_number": 100
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.7175,
+            "confidence": 0.6546,
             "bbox": [
-                5957.35,
-                4034.12,
-                6528.0,
-                4407.08
+                0.0,
+                2304.0,
+                200.09,
+                2928.16
             ],
             "source_model": "custom",
-            "tile_number": 109
+            "tile_number": 57
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6856,
+            "confidence": 0.6095,
             "bbox": [
-                4632.56,
-                1366.21,
-                5193.58,
-                1920.0
+                576.0,
+                1731.66,
+                1206.5,
+                2267.34
             ],
             "source_model": "custom",
-            "tile_number": 37
+            "tile_number": 44
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6292,
+            "confidence": 0.6048,
             "bbox": [
-                4622.66,
+                0.0,
+                4335.93,
+                634.61,
+                4800.0
+            ],
+            "source_model": "custom",
+            "tile_number": 99
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.5689,
+            "bbox": [
                 1728.0,
-                5160.51,
-                2066.97
+                577.66,
+                2313.48,
+                1224.69
             ],
             "source_model": "custom",
-            "tile_number": 51
+            "tile_number": 18
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6239,
+            "confidence": 0.551,
+            "bbox": [
+                3456.0,
+                2494.13,
+                3651.32,
+                3072.0
+            ],
+            "source_model": "custom",
+            "tile_number": 63
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.5401,
             "bbox": [
                 6336.0,
-                1728.0,
-                6974.2,
-                2333.74
+                1729.97,
+                6881.85,
+                2312.62
             ],
             "source_model": "custom",
             "tile_number": 54
@@ -205,77 +244,116 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6149,
+            "confidence": 0.5114,
             "bbox": [
-                6442.28,
-                4032.0,
-                7104.0,
-                4529.6
+                3456.34,
+                2880.0,
+                3639.09,
+                3484.99
             ],
             "source_model": "custom",
-            "tile_number": 110
+            "tile_number": 77
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6123,
+            "confidence": 0.4827,
             "bbox": [
-                6915.7,
+                5184.0,
+                577.82,
+                5800.86,
+                1225.21
+            ],
+            "source_model": "custom",
+            "tile_number": 24
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.4785,
+            "bbox": [
+                1152.0,
                 2304.0,
-                7407.51,
-                2576.32
+                1711.35,
+                2949.45
             ],
             "source_model": "custom",
-            "tile_number": 69
+            "tile_number": 59
+        },
+        {
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.477,
+            "bbox": [
+                7184.0,
+                4184.73,
+                7811.25,
+                4800.0
+            ],
+            "source_model": "custom",
+            "tile_number": 112
+        },
+        {
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.4744,
+            "bbox": [
+                2880.0,
+                3462.58,
+                3512.31,
+                3899.31
+            ],
+            "source_model": "custom",
+            "tile_number": 90
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6119,
+            "confidence": 0.4729,
             "bbox": [
-                6415.84,
+                1152.0,
                 0.0,
-                7069.42,
-                595.11
+                1846.23,
+                365.39
             ],
             "source_model": "custom",
-            "tile_number": 12
+            "tile_number": 3
+        },
+        {
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.4723,
+            "bbox": [
+                5931.99,
+                4182.61,
+                6528.0,
+                4800.0
+            ],
+            "source_model": "custom",
+            "tile_number": 109
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.6065,
+            "confidence": 0.4683,
             "bbox": [
-                7393.63,
-                0.0,
-                7952.0,
-                505.24
+                2305.81,
+                1728.0,
+                2853.51,
+                2371.91
             ],
             "source_model": "custom",
-            "tile_number": 14
+            "tile_number": 47
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.5937,
+            "confidence": 0.4391,
             "bbox": [
-                4410.45,
-                5171.46,
-                4439.4,
-                5201.74
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.5528,
-            "bbox": [
-                1217.16,
-                1728.41,
-                1582.43,
-                1958.75
+                1152.0,
+                1729.88,
+                1790.55,
+                2285.95
             ],
             "source_model": "custom",
             "tile_number": 45
@@ -283,168 +361,25 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.5445,
+            "confidence": 0.4386,
             "bbox": [
-                2916.51,
-                5125.95,
-                2935.09,
-                5144.59
-            ],
-            "source_model": "custom",
-            "tile_number": 118
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.5337,
-            "bbox": [
-                173.12,
-                576.0,
-                768.0,
-                1186.13
-            ],
-            "source_model": "custom",
-            "tile_number": 15
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.5325,
-            "bbox": [
-                327.9,
-                0.0,
-                768.0,
-                307.91
-            ],
-            "source_model": "custom",
-            "tile_number": 1
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.5279,
-            "bbox": [
-                5814.68,
-                4529.89,
-                5840.53,
-                4553.76
-            ],
-            "source_model": "custom",
-            "tile_number": 108
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.5268,
-            "bbox": [
-                5178.34,
-                3358.98,
-                5374.85,
-                3648.0
-            ],
-            "source_model": "custom",
-            "tile_number": 79
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.5249,
-            "bbox": [
-                2304.0,
-                576.0,
-                2969.38,
-                1220.0
-            ],
-            "source_model": "custom",
-            "tile_number": 19
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.524,
-            "bbox": [
-                5922.8,
                 1152.0,
-                6528.0,
-                1627.3
+                2881.09,
+                1778.12,
+                3533.63
             ],
             "source_model": "custom",
-            "tile_number": 39
+            "tile_number": 73
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.5043,
+            "confidence": 0.4333,
             "bbox": [
-                2839.68,
-                4986.3,
-                2861.68,
-                5010.45
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.502,
-            "bbox": [
-                578.54,
-                576.0,
-                1194.46,
-                940.32
-            ],
-            "source_model": "custom",
-            "tile_number": 16
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4965,
-            "bbox": [
-                4481.02,
-                4623.92,
-                4521.35,
-                4659.18
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4955,
-            "bbox": [
-                2950.57,
-                5024.16,
-                2972.88,
-                5046.15
-            ],
-            "source_model": "custom",
-            "tile_number": 118
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4845,
-            "bbox": [
-                2303.21,
-                4493.97,
-                2324.23,
-                4515.77
-            ],
-            "source_model": "custom",
-            "tile_number": 102
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4808,
-            "bbox": [
-                3874.21,
+                3727.96,
                 1728.0,
                 4224.0,
-                2268.65
+                2355.56
             ],
             "source_model": "custom",
             "tile_number": 49
@@ -452,259 +387,64 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.4781,
+            "confidence": 0.4289,
             "bbox": [
-                4797.71,
-                5012.89,
-                4841.49,
-                5050.69
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4769,
-            "bbox": [
-                2811.14,
-                4795.46,
-                2833.18,
-                4817.47
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4718,
-            "bbox": [
-                2893.59,
-                4717.74,
-                2918.95,
-                4745.62
-            ],
-            "source_model": "custom",
-            "tile_number": 103
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4704,
-            "bbox": [
-                6912.0,
-                1728.0,
-                7512.84,
-                2320.03
-            ],
-            "source_model": "custom",
-            "tile_number": 55
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4679,
-            "bbox": [
-                2285.16,
-                4951.57,
-                2305.21,
-                4971.68
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4557,
-            "bbox": [
-                5941.86,
-                3457.01,
-                6526.18,
-                3952.35
-            ],
-            "source_model": "custom",
-            "tile_number": 95
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4505,
-            "bbox": [
-                5814.12,
-                5143.39,
-                5846.68,
-                5177.96
-            ],
-            "source_model": "custom",
-            "tile_number": 123
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4421,
-            "bbox": [
-                3077.24,
-                4711.24,
-                3097.36,
-                4730.29
-            ],
-            "source_model": "custom",
-            "tile_number": 118
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4374,
-            "bbox": [
-                5341.5,
-                2304.0,
-                5746.61,
-                2411.07
-            ],
-            "source_model": "custom",
-            "tile_number": 66
-        },
-        {
-            "class": "no helmet",
-            "class_normalized": "no_helmet",
-            "confidence": 0.437,
-            "bbox": [
-                5410.47,
-                3500.07,
-                5558.75,
+                3882.81,
+                3019.19,
+                4217.7,
                 3648.0
             ],
             "source_model": "custom",
-            "tile_number": 80
+            "tile_number": 77
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.4359,
+            "confidence": 0.4266,
             "bbox": [
-                2917.96,
-                4908.89,
-                2954.72,
-                4943.31
+                0.0,
+                2493.05,
+                320.3,
+                3072.0
             ],
             "source_model": "custom",
-            "tile_number": 117
+            "tile_number": 57
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.4328,
+            "confidence": 0.4218,
             "bbox": [
-                239.45,
-                2.06,
-                768.0,
-                506.25
+                5760.0,
+                576.0,
+                6407.11,
+                1221.16
             ],
             "source_model": "custom",
-            "tile_number": 1
+            "tile_number": 25
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.429,
+            "confidence": 0.3991,
             "bbox": [
-                6912.0,
-                1913.03,
-                7469.54,
-                2496.0
+                2880.0,
+                1157.83,
+                3520.52,
+                1636.05
             ],
             "source_model": "custom",
-            "tile_number": 55
+            "tile_number": 34
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.4274,
+            "confidence": 0.3942,
             "bbox": [
-                4436.65,
-                4827.05,
-                4461.02,
-                4852.49
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4265,
-            "bbox": [
-                5206.25,
-                5122.98,
-                5235.73,
-                5149.56
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4261,
-            "bbox": [
-                4612.68,
-                2304.2,
-                5121.14,
-                2576.6
-            ],
-            "source_model": "custom",
-            "tile_number": 65
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.424,
-            "bbox": [
-                4344.57,
-                5056.21,
-                4366.38,
-                5078.21
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4188,
-            "bbox": [
-                2605.52,
-                5056.04,
-                2626.33,
-                5077.32
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4171,
-            "bbox": [
-                4461.59,
-                4767.59,
-                4483.67,
-                4791.57
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4157,
-            "bbox": [
-                5188.94,
-                3457.93,
-                5610.46,
-                3897.56
+                5184.0,
+                3456.0,
+                5754.18,
+                4101.9
             ],
             "source_model": "custom",
             "tile_number": 94
@@ -712,1481 +452,116 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.4152,
-            "bbox": [
-                7418.77,
-                2880.0,
-                7951.97,
-                3465.08
-            ],
-            "source_model": "custom",
-            "tile_number": 84
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4046,
-            "bbox": [
-                5565.56,
-                5167.68,
-                5586.92,
-                5188.99
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4023,
-            "bbox": [
-                6932.96,
-                177.95,
-                7601.09,
-                768.0
-            ],
-            "source_model": "custom",
-            "tile_number": 13
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4009,
-            "bbox": [
-                4503.03,
-                5029.61,
-                4535.27,
-                5057.78
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4006,
-            "bbox": [
-                0.0,
-                159.69,
-                628.21,
-                768.0
-            ],
-            "source_model": "custom",
-            "tile_number": 1
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.4005,
-            "bbox": [
-                4879.38,
-                5227.59,
-                4907.33,
-                5254.4
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3995,
-            "bbox": [
-                5187.29,
-                3349.6,
-                5655.92,
-                3646.18
-            ],
-            "source_model": "custom",
-            "tile_number": 80
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3995,
-            "bbox": [
-                2393.21,
-                4668.26,
-                2423.51,
-                4695.28
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3993,
-            "bbox": [
-                39.29,
-                1152.0,
-                672.03,
-                1460.77
-            ],
-            "source_model": "custom",
-            "tile_number": 29
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3965,
-            "bbox": [
-                5705.05,
-                4657.13,
-                5730.75,
-                4682.75
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3962,
-            "bbox": [
-                6912.0,
-                2304.0,
-                7381.43,
-                2836.66
-            ],
-            "source_model": "custom",
-            "tile_number": 69
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3959,
-            "bbox": [
-                2371.91,
-                5143.53,
-                2392.55,
-                5165.46
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3943,
-            "bbox": [
-                6336.0,
-                3456.0,
-                6993.21,
-                4066.58
-            ],
-            "source_model": "custom",
-            "tile_number": 96
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3942,
-            "bbox": [
-                5660.98,
-                5153.42,
-                5683.42,
-                5174.6
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3941,
-            "bbox": [
-                4614.55,
-                5171.2,
-                4641.77,
-                5194.25
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3929,
-            "bbox": [
-                7381.2,
-                3456.0,
-                7952.0,
-                3992.05
-            ],
-            "source_model": "custom",
-            "tile_number": 98
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3889,
-            "bbox": [
-                5386.5,
-                4913.53,
-                5408.24,
-                4935.27
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3878,
-            "bbox": [
-                2305.62,
-                5258.02,
-                2328.02,
-                5278.35
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
             "confidence": 0.387,
             "bbox": [
-                5246.13,
-                4032.0,
-                5564.64,
-                4120.61
+                7184.0,
+                4537.85,
+                7789.17,
+                5186.95
             ],
             "source_model": "custom",
-            "tile_number": 108
+            "tile_number": 126
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.3858,
+            "confidence": 0.3819,
             "bbox": [
-                5899.11,
-                5163.86,
-                5923.65,
-                5190.38
+                1728.0,
+                1728.0,
+                2365.26,
+                2376.62
             ],
             "source_model": "custom",
-            "tile_number": 122
+            "tile_number": 46
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.3847,
+            "confidence": 0.3815,
             "bbox": [
-                1914.24,
-                5166.28,
-                1945.75,
-                5194.21
+                1152.0,
+                4681.54,
+                1783.67,
+                5304.0
             ],
             "source_model": "custom",
-            "tile_number": 116
+            "tile_number": 115
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.3845,
+            "confidence": 0.3756,
             "bbox": [
-                5803.83,
-                4809.21,
-                5828.67,
-                4833.0
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3839,
-            "bbox": [
-                5209.87,
-                5155.21,
-                5235.16,
-                5178.48
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3836,
-            "bbox": [
-                6339.44,
-                1729.88,
-                6528.0,
-                2206.61
-            ],
-            "source_model": "custom",
-            "tile_number": 53
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3817,
-            "bbox": [
-                5950.73,
-                5202.42,
-                5973.11,
-                5224.52
-            ],
-            "source_model": "custom",
-            "tile_number": 123
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3759,
-            "bbox": [
-                6914.5,
-                3456.0,
-                7328.12,
-                3553.05
-            ],
-            "source_model": "custom",
-            "tile_number": 97
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3751,
-            "bbox": [
-                4745.21,
-                4986.99,
-                4774.95,
-                5013.86
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3744,
-            "bbox": [
-                2416.54,
-                5230.23,
-                2440.1,
-                5249.84
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.371,
-            "bbox": [
-                6912.0,
-                3456.32,
-                7337.69,
-                3641.86
-            ],
-            "source_model": "custom",
-            "tile_number": 97
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.37,
-            "bbox": [
-                2501.12,
-                4685.19,
-                2527.75,
-                4712.63
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3652,
-            "bbox": [
-                5743.96,
-                4887.69,
-                5771.38,
-                4912.99
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3598,
-            "bbox": [
-                4607.23,
-                5058.92,
-                4632.02,
-                5083.46
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3597,
-            "bbox": [
-                2900.47,
-                576.0,
-                3228.65,
-                679.68
-            ],
-            "source_model": "custom",
-            "tile_number": 20
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3516,
-            "bbox": [
-                7432.03,
-                2414.69,
-                7478.68,
-                2466.64
-            ],
-            "source_model": "custom",
-            "tile_number": 56
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3501,
-            "bbox": [
-                6336.0,
-                1355.97,
-                6961.8,
-                1920.0
-            ],
-            "source_model": "custom",
-            "tile_number": 40
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3496,
-            "bbox": [
-                2763.74,
-                5134.07,
-                2787.52,
-                5155.84
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3496,
-            "bbox": [
-                4357.04,
-                4981.09,
-                4380.88,
-                5003.39
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3457,
-            "bbox": [
-                2022.55,
-                1569.97,
-                2077.52,
-                1631.39
-            ],
-            "source_model": "custom",
-            "tile_number": 32
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3456,
-            "bbox": [
-                4367.59,
-                5015.92,
-                4392.08,
-                5039.78
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3436,
-            "bbox": [
-                5623.24,
-                4772.74,
-                5649.37,
-                4797.88
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "no helmet",
-            "class_normalized": "no_helmet",
-            "confidence": 0.3417,
-            "bbox": [
-                4788.33,
-                3540.29,
-                4928.65,
+                4259.14,
+                3038.09,
+                4800.0,
                 3648.0
             ],
             "source_model": "custom",
-            "tile_number": 79
+            "tile_number": 78
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.3379,
+            "confidence": 0.3616,
             "bbox": [
-                4300.35,
-                5190.51,
-                4326.12,
-                5218.93
+                340.51,
+                4033.48,
+                768.0,
+                4314.89
             ],
             "source_model": "custom",
-            "tile_number": 120
+            "tile_number": 99
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.3448,
+            "bbox": [
+                1161.64,
+                4032.0,
+                1757.88,
+                4667.58
+            ],
+            "source_model": "custom",
+            "tile_number": 101
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.3376,
+            "bbox": [
+                0.0,
+                4538.22,
+                611.16,
+                5183.69
+            ],
+            "source_model": "custom",
+            "tile_number": 113
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
             "confidence": 0.3371,
             "bbox": [
-                2747.53,
-                4413.04,
-                2775.82,
-                4443.94
+                6336.0,
+                576.88,
+                6983.34,
+                1228.02
             ],
             "source_model": "custom",
-            "tile_number": 103
+            "tile_number": 26
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.336,
-            "bbox": [
-                2523.03,
-                4478.26,
-                2544.69,
-                4499.78
-            ],
-            "source_model": "custom",
-            "tile_number": 103
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3359,
-            "bbox": [
-                4523.89,
-                5092.81,
-                4547.63,
-                5117.83
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3356,
-            "bbox": [
-                4976.29,
-                2880.0,
-                5376.0,
-                3026.92
-            ],
-            "source_model": "custom",
-            "tile_number": 79
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3329,
-            "bbox": [
-                5681.22,
-                5110.39,
-                5701.83,
-                5131.3
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3319,
-            "bbox": [
-                1653.08,
-                5124.51,
-                1671.41,
-                5145.89
-            ],
-            "source_model": "custom",
-            "tile_number": 115
-        },
-        {
-            "class": "no helmet",
-            "class_normalized": "no_helmet",
-            "confidence": 0.3301,
-            "bbox": [
-                5184.0,
-                1728.0,
-                5349.25,
-                1936.47
-            ],
-            "source_model": "custom",
-            "tile_number": 52
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3299,
-            "bbox": [
-                3711.08,
-                1280.55,
-                3931.79,
-                1434.38
-            ],
-            "source_model": "custom",
-            "tile_number": 35
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3281,
-            "bbox": [
-                576.0,
-                161.58,
-                1211.98,
-                768.0
-            ],
-            "source_model": "custom",
-            "tile_number": 2
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.328,
-            "bbox": [
-                4764.96,
-                4746.07,
-                4793.87,
-                4771.73
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.323,
-            "bbox": [
-                2354.98,
-                5077.01,
-                2387.83,
-                5104.08
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3197,
-            "bbox": [
-                2829.82,
-                5252.85,
-                2852.57,
-                5277.58
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3175,
-            "bbox": [
-                5929.02,
-                5145.79,
-                5949.81,
-                5167.63
-            ],
-            "source_model": "custom",
-            "tile_number": 123
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3145,
-            "bbox": [
-                5873.06,
-                4893.97,
-                5894.66,
-                4914.15
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3141,
-            "bbox": [
-                2802.28,
-                4978.7,
-                2819.94,
-                4999.19
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3136,
-            "bbox": [
-                4358.73,
-                5258.55,
-                4384.89,
-                5283.7
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3122,
-            "bbox": [
-                2870.18,
-                5085.82,
-                2887.97,
-                5102.32
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3102,
-            "bbox": [
-                5886.31,
-                4979.03,
-                5931.74,
-                5012.14
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3095,
-            "bbox": [
-                2454.36,
-                5024.08,
-                2471.79,
-                5042.34
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3078,
-            "bbox": [
-                332.26,
-                0.0,
-                759.56,
-                100.62
-            ],
-            "source_model": "custom",
-            "tile_number": 1
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3046,
-            "bbox": [
-                7184.53,
-                2306.95,
-                7390.66,
-                2572.52
-            ],
-            "source_model": "custom",
-            "tile_number": 70
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3017,
-            "bbox": [
-                6431.28,
-                4536.0,
-                7029.56,
-                4631.15
-            ],
-            "source_model": "custom",
-            "tile_number": 124
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3012,
-            "bbox": [
-                4393.26,
-                5120.05,
-                4426.88,
-                5162.05
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3008,
-            "bbox": [
-                2337.93,
-                5248.56,
-                2355.86,
-                5266.79
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.3001,
-            "bbox": [
-                4986.64,
-                4536.0,
-                5375.93,
-                5004.79
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2999,
-            "bbox": [
-                576.0,
-                797.6,
-                1216.43,
-                1344.0
-            ],
-            "source_model": "custom",
-            "tile_number": 16
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2977,
-            "bbox": [
-                5824.16,
-                5031.74,
-                5844.79,
-                5052.13
-            ],
-            "source_model": "custom",
-            "tile_number": 123
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2973,
-            "bbox": [
-                2242.11,
-                4855.98,
-                2261.78,
-                4873.65
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2967,
-            "bbox": [
-                4719.09,
-                5234.39,
-                4739.57,
-                5256.22
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2962,
-            "bbox": [
-                5894.82,
-                5206.71,
-                5917.3,
-                5229.83
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.296,
-            "bbox": [
-                5184.26,
-                2880.0,
-                5446.43,
-                3030.9
-            ],
-            "source_model": "custom",
-            "tile_number": 80
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2956,
-            "bbox": [
-                2137.23,
-                4996.8,
-                2160.86,
-                5017.87
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2945,
-            "bbox": [
-                4655.1,
-                4772.45,
-                4683.59,
-                4800.84
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2925,
-            "bbox": [
-                2778.76,
-                5202.69,
-                2808.54,
-                5226.35
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2903,
-            "bbox": [
-                5042.13,
-                5115.84,
-                5075.78,
-                5145.85
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "no helmet",
-            "class_normalized": "no_helmet",
-            "confidence": 0.29,
-            "bbox": [
-                7597.43,
-                2432.22,
-                7756.33,
-                2597.72
-            ],
-            "source_model": "custom",
-            "tile_number": 70
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.289,
-            "bbox": [
-                4835.12,
-                4927.02,
-                4856.46,
-                4946.47
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2873,
-            "bbox": [
-                2618.73,
-                4543.18,
-                2640.83,
-                4567.91
-            ],
-            "source_model": "custom",
-            "tile_number": 117
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.286,
-            "bbox": [
-                5753.87,
-                5154.58,
-                5769.12,
-                5171.16
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2857,
-            "bbox": [
-                4589.62,
-                5060.38,
-                4611.04,
-                5082.05
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2857,
-            "bbox": [
-                5687.17,
-                5052.21,
-                5718.09,
-                5079.58
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2855,
-            "bbox": [
-                4629.54,
-                1728.0,
-                4800.0,
-                1975.94
-            ],
-            "source_model": "custom",
-            "tile_number": 50
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2847,
-            "bbox": [
-                4341.68,
-                5213.29,
-                4369.7,
-                5242.0
-            ],
-            "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2814,
-            "bbox": [
-                3095.7,
-                4665.27,
-                3119.9,
-                4688.41
-            ],
-            "source_model": "custom",
-            "tile_number": 118
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2789,
-            "bbox": [
-                2270.85,
-                5134.6,
-                2290.64,
-                5154.53
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.278,
-            "bbox": [
-                7414.04,
-                5.34,
-                7678.59,
-                349.06
-            ],
-            "source_model": "custom",
-            "tile_number": 13
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2773,
+            "confidence": 0.3331,
             "bbox": [
                 6912.0,
-                576.87,
-                7337.32,
-                936.84
-            ],
-            "source_model": "custom",
-            "tile_number": 27
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2773,
-            "bbox": [
-                2168.45,
-                5182.44,
-                2188.39,
-                5199.61
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2772,
-            "bbox": [
-                2320.7,
-                4994.19,
-                2340.76,
-                5015.2
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2756,
-            "bbox": [
-                6336.86,
-                1152.0,
-                6817.42,
-                1438.09
-            ],
-            "source_model": "custom",
-            "tile_number": 40
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2751,
-            "bbox": [
-                5361.56,
-                5157.24,
-                5383.84,
-                5183.09
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2737,
-            "bbox": [
-                5338.87,
-                5176.95,
-                5362.86,
-                5198.59
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.271,
-            "bbox": [
-                2972.97,
-                5218.03,
-                2996.9,
-                5240.03
-            ],
-            "source_model": "custom",
-            "tile_number": 118
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2706,
-            "bbox": [
-                2366.29,
-                4855.87,
-                2390.23,
-                4878.35
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2687,
-            "bbox": [
-                1968.36,
-                4735.51,
-                2007.93,
-                4771.56
-            ],
-            "source_model": "custom",
-            "tile_number": 102
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2684,
-            "bbox": [
-                5483.19,
-                5172.8,
-                5506.27,
-                5194.94
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2681,
-            "bbox": [
-                4922.51,
-                4956.99,
-                4948.47,
-                4979.27
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2664,
-            "bbox": [
-                2856.0,
-                4641.35,
-                2879.13,
-                4663.59
-            ],
-            "source_model": "custom",
-            "tile_number": 103
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.266,
-            "bbox": [
-                6225.6,
-                4536.0,
-                6527.61,
-                4629.37
-            ],
-            "source_model": "custom",
-            "tile_number": 123
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2653,
-            "bbox": [
-                2848.19,
-                4358.94,
-                2875.31,
-                4382.21
-            ],
-            "source_model": "custom",
-            "tile_number": 103
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2653,
-            "bbox": [
-                5431.99,
-                5166.99,
-                5451.96,
-                5188.34
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "no helmet",
-            "class_normalized": "no_helmet",
-            "confidence": 0.2651,
-            "bbox": [
-                7187.05,
-                634.32,
-                7378.72,
-                820.18
-            ],
-            "source_model": "custom",
-            "tile_number": 28
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.265,
-            "bbox": [
-                2482.79,
-                5215.55,
-                2495.9,
-                5239.42
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2649,
-            "bbox": [
-                5335.1,
-                5068.52,
-                5353.37,
-                5087.77
-            ],
-            "source_model": "custom",
-            "tile_number": 122
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2648,
-            "bbox": [
-                2861.49,
-                4701.86,
-                2895.76,
-                4730.24
-            ],
-            "source_model": "custom",
-            "tile_number": 103
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2647,
-            "bbox": [
-                4836.36,
-                5058.4,
-                4860.68,
-                5080.31
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2639,
-            "bbox": [
-                1776.06,
-                4607.44,
-                1793.45,
-                4626.16
-            ],
-            "source_model": "custom",
-            "tile_number": 116
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2627,
-            "bbox": [
-                4610.29,
-                4032.0,
-                4991.66,
-                4132.85
-            ],
-            "source_model": "custom",
-            "tile_number": 107
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2605,
-            "bbox": [
-                2925.79,
-                4702.88,
-                2947.32,
-                4724.31
-            ],
-            "source_model": "custom",
-            "tile_number": 118
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2599,
-            "bbox": [
-                6820.42,
-                3456.0,
-                7101.97,
-                3646.45
-            ],
-            "source_model": "custom",
-            "tile_number": 96
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2589,
-            "bbox": [
-                4905.1,
-                5247.87,
-                4927.93,
-                5270.89
-            ],
-            "source_model": "custom",
-            "tile_number": 121
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2575,
-            "bbox": [
-                6912.0,
-                4536.0,
-                7266.68,
-                4627.96
+                4541.0,
+                7397.79,
+                5130.66
             ],
             "source_model": "custom",
             "tile_number": 125
@@ -2194,41 +569,171 @@
         {
             "class": "helmet",
             "class_normalized": "helmet",
-            "confidence": 0.2547,
+            "confidence": 0.3327,
             "bbox": [
-                2611.95,
-                4308.1,
-                2638.51,
-                4333.75
+                4608.87,
+                3538.53,
+                5243.37,
+                4224.0
             ],
             "source_model": "custom",
-            "tile_number": 103
+            "tile_number": 93
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.3087,
+            "bbox": [
+                3853.22,
+                2492.45,
+                4217.97,
+                3070.88
+            ],
+            "source_model": "custom",
+            "tile_number": 63
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.3055,
+            "bbox": [
+                7184.0,
+                2880.57,
+                7822.94,
+                3446.11
+            ],
+            "source_model": "custom",
+            "tile_number": 84
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2967,
+            "bbox": [
+                3457.2,
+                3024.97,
+                3592.87,
+                3648.0
+            ],
+            "source_model": "custom",
+            "tile_number": 77
+        },
+        {
+            "class": "no helmet",
+            "class_normalized": "no_helmet",
+            "confidence": 0.2881,
+            "bbox": [
+                6825.89,
+                1728.97,
+                7104.0,
+                2357.83
+            ],
+            "source_model": "custom",
+            "tile_number": 54
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2841,
+            "bbox": [
+                0.0,
+                2880.45,
+                264.45,
+                3478.71
+            ],
+            "source_model": "custom",
+            "tile_number": 71
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2825,
+            "bbox": [
+                6912.0,
+                4037.44,
+                7510.49,
+                4638.96
+            ],
+            "source_model": "custom",
+            "tile_number": 111
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2805,
+            "bbox": [
+                0.0,
+                1912.97,
+                291.23,
+                2496.0
+            ],
+            "source_model": "custom",
+            "tile_number": 43
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.279,
+            "bbox": [
+                576.0,
+                1152.53,
+                1243.3,
+                1804.6
+            ],
+            "source_model": "custom",
+            "tile_number": 30
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2732,
+            "bbox": [
+                2304.08,
+                1239.81,
+                2961.23,
+                1920.0
+            ],
+            "source_model": "custom",
+            "tile_number": 33
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2705,
+            "bbox": [
+                0.86,
+                2304.0,
+                375.29,
+                2659.01
+            ],
+            "source_model": "custom",
+            "tile_number": 57
+        },
+        {
+            "class": "helmet",
+            "class_normalized": "helmet",
+            "confidence": 0.2542,
+            "bbox": [
+                1728.0,
+                1153.62,
+                2393.91,
+                1797.78
+            ],
+            "source_model": "custom",
+            "tile_number": 32
         },
         {
             "class": "helmet",
             "class_normalized": "helmet",
             "confidence": 0.2538,
             "bbox": [
-                4365.46,
-                5140.65,
-                4387.69,
-                5162.88
+                7184.0,
+                576.0,
+                7825.88,
+                1222.0
             ],
             "source_model": "custom",
-            "tile_number": 120
-        },
-        {
-            "class": "helmet",
-            "class_normalized": "helmet",
-            "confidence": 0.2502,
-            "bbox": [
-                2123.03,
-                4593.58,
-                2143.18,
-                4614.47
-            ],
-            "source_model": "custom",
-            "tile_number": 116
+            "tile_number": 28
         }
     ],
     "violations": [],
