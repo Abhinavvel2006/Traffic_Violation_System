@@ -17,7 +17,7 @@ while True:
         source=frame,
         imgsz=640,
         max_det=1,
-        conf=0.45,
+        conf=0.50,
         device="cpu",
         verbose=False
     )
@@ -29,4 +29,4 @@ while True:
         break
 
 cap.release()
-cv2.destroyAllWindows()
+cv2.destroyAllWindows()   
