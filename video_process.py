@@ -16,6 +16,7 @@ while True:
     results = model.predict(
         source=frame,
         imgsz=640,
+        max_det=1,
         conf=0.45,
         device="cpu",
         verbose=False
